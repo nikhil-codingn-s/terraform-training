@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+*.tfvars
+
+# Backend state backups
+*.backup
+*.lock.hcl
+
+# Keys & credentials
+*.pem
+*.key
+*.crt
+
+# Python notebook / cache (if any)
+__pycache__/
